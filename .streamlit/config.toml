@@ -1,0 +1,12 @@
+[theme]
+base="light"
+primaryColor="#2583f0" # Botones, slider, elementos seleccionados
+backgroundColor="#cef2f0" # Color fondo de pagina
+textColor="#172a44"
+baseRadius="0.75rem"
+borderColor="#eeb007"
+showWidgetBorder= true
+
+[theme.sidebar]
+backgroundColor="#eeaa18"
+textColor="#140b63"
